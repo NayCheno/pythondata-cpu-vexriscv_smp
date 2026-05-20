@@ -1,3 +1,4 @@
+`define SYNTHESIS
 // Generator : SpinalHDL dev    git head : 4fd59f09e99b2a3a9e2d5fa00fdad9a536652ae2
 // Component : VexRiscvLitexSmpCluster_Cc1_Iw32Is4096Iy1_Dw32Ds4096Dy1_ITs4DTs4_Ood_Wm
 // Git hash  : d7e9c726c36c66caf0f6bc4c15ffc659f27c237f
